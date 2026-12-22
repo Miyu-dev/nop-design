@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>09 Bento の弁当箱のモジュールのグリッド</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Geist+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1200px;height:750px;overflow:hidden;background:#F5F5F7}
+body{position:relative;font-family:Inter,"Noto Sans JP",sans-serif;color:#1d1d1f}
+h1{position:absolute;left:56px;top:36px;margin:0;font:900 40px/1.1 "Noto Sans JP";letter-spacing:-.02em}
+.sub{position:absolute;right:56px;top:50px;font:500 13px "Geist Mono";color:#6e6e73;letter-spacing:.06em}
+.g{position:absolute;left:56px;right:56px;top:112px;bottom:48px;display:grid;gap:16px;
+ grid-template-columns:1.25fr 1fr 1fr 1fr;grid-template-rows:1fr 1fr 1fr;
+ grid-template-areas:"a b b c" "a d e c" "f f e g"}
+.k{background:#fff;border-radius:24px;border:1px solid rgba(0,0,0,.06);box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.04);padding:22px 24px;position:relative;overflow:hidden}
+.l{font:500 12px "Geist Mono";color:#6e6e73;letter-spacing:.08em}
+.v{font:800 52px/1 Inter;letter-spacing:-.04em;margin-top:10px;font-variant-numeric:tabular-nums}
+.v small{font:700 20px "Noto Sans JP";letter-spacing:0;margin-left:4px}
+.t{font:400 16px/1.5 "Noto Sans JP";color:#424245;margin-top:8px}
+.a{grid-area:a;background:#0071E3;color:#fff;border-color:transparent}
+.a .l,.a .t{color:rgba(255,255,255,.88)}
+.a .v{font-size:108px;margin-top:26px}
+.a .v small{font-size:34px}
+.b{grid-area:b}.c{grid-area:c}.d{grid-area:d}.e{grid-area:e}.f{grid-area:f}.g2{grid-area:g}
+svg{position:absolute;left:0;bottom:0;width:100%}
+.bar{height:10px;border-radius:5px;background:#e8e8ed;margin-top:20px;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:#0071E3}
+.dots{display:grid;grid-template-columns:repeat(16,1fr);gap:6px;margin-top:16px}
+.dots i{aspect-ratio:1;border-radius:50%;background:#0071E3}.dots i.o{background:#e1e1e6}
+.ic{width:34px;height:34px;border-radius:10px;background:#EAF3FF;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+</style></head><body>
+<h1>2026 海洋保護年報</h1><div class="sub">碧島海洋基金 · 通年</div>
+<div class="g">
+ <div class="k a"><div class="l">清掃した海岸線</div><div class="v">312<small>km</small></div><div class="t">東京から静岡までの距離に相当。</div></div>
+ <div class="k b"><div class="l">回収した漂着ごみ</div><div class="v">86.4<small>トン</small></div><div class="t">うち漁網とブイが 41%、昨年より 27% 多く回収。</div>
+  <svg viewBox="0 0 400 70" preserveAspectRatio="none" height="70"><path d="M0 60 L50 52 L100 56 L150 40 L200 44 L250 28 L300 30 L350 14 L400 10 L400 70 L0 70Z" fill="#0071E3" opacity=".1"/><path d="M0 60 L50 52 L100 56 L150 40 L200 44 L250 28 L300 30 L350 14 L400 10" fill="none" stroke="#0071E3" stroke-width="3"/></svg></div>
+ <div class="k c"><div class="ic"><svg style="position:static;width:20px" viewBox="0 0 24 24" fill="none" stroke="#0071E3" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 1.6 6 5"/></svg></div><div class="l">ボランティア</div><div class="v">4,215<small>人</small></div><div class="t">初参加が 6 割、34 の大学のサークルが加わった。</div></div>
+ <div class="k d"><div class="l">観測地点</div><div class="v">48</div><div class="t">12 か所を新設</div></div>
+ <div class="k e"><div class="l">サンゴの生存率</div><div class="v">71<small>%</small></div><div class="bar"><i style="width:71%"></i></div><div class="t">1,800 株を移植、12 か月の観測を完了。</div></div>
+ <div class="k f"><div class="l">ビーチクリーン · 通年 16 回</div><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></div><div class="t" style="margin-top:14px">12 回を完了、第 13 回は 11 月。</div></div>
+ <div class="k g2"><div class="l">寄付</div><div class="v" style="font-size:44px">¥186<small>万円</small></div></div>
+</div>
+</body></html>

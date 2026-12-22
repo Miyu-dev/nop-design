@@ -1,0 +1,37 @@
+{
+  "name": "nop-design",
+  "version": "0.1.0",
+  "description": "nop-design：HTML で高精細なプロトタイプ・スライド・アニメーション・ビジュアライゼーションを作り、PDF と編集可能な PPTX に書き出すエージェント用スキル。",
+  "license": "MIT",
+  "author": "nop-design contributors",
+  "homepage": "https://github.com/Miyu-dev/nop-design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Miyu-dev/nop-design.git"
+  },
+  "keywords": [
+    "agent-skill",
+    "design",
+    "prototype",
+    "slides"
+  ],
+  "files": [
+    "SKILL.md",
+    "references",
+    "scripts/*.py",
+    "scripts/*.mjs",
+    "scripts/*.js",
+    "scripts/*.sh",
+    "assets",
+    "SECURITY.md"
+  ],
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.59.1",
+    "pptxgenjs": "^4.0.1"
+  },
+  "private": true,
+  "overrides": {
+    "image-size": "^2.0.3"
+  }
+}

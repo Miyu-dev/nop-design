@@ -1,0 +1,40 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>16 トポロジー簡略化の路線図</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1200px;height:750px;overflow:hidden}
+body{background:#fff;font-family:'Jost','Noto Sans JP',sans-serif;color:#111;position:relative}
+.hd{position:absolute;left:48px;top:30px}
+h1{margin:0;font-size:34px;font-weight:700;letter-spacing:-.3px}
+.hd p{margin:6px 0 0;font-size:16px;color:#444}
+.lg{position:absolute;right:48px;top:34px;font-size:16px;line-height:1.9;font-weight:500}
+.lg i{display:inline-block;width:34px;height:10px;margin-right:10px;vertical-align:middle}
+.lg .o{display:inline-block;width:14px;height:14px;border:4px solid #111;border-radius:50%;margin-right:18px;margin-left:10px;vertical-align:middle;box-sizing:content-box;background:#fff;width:8px;height:8px}
+svg{position:absolute;left:0;top:0}
+.ft{position:absolute;left:48px;bottom:18px;font-size:13px;color:#555}
+</style></head><body>
+<div class="hd"><h1>2026 夏の急行バス路線網</h1><p>模式図、縮尺なし · 路線は 0° / 45° / 90° のみ</p></div>
+<div class="lg"><div><i style="background:#e0312b"></i>1 湖周急行</div><div><i style="background:#1c5bb8"></i>2 南北急行</div><div><i style="background:#1f9d55"></i>3 東港急行</div><div><i style="background:#f08a00"></i>4 学園都市線</div><div><span class="o"></span>乗換駅</div></div>
+<svg width="1200" height="750" id="s"></svg>
+<div class="ft">模式図のため、実際の距離と方角では描いていない。乗り換えの情報は駅の掲示を正とする。</div>
+<script>
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('s');
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||s).appendChild(e);return e}
+const L=[
+['#e0312b','120,250 350,250 450,350 700,350 800,250 1080,250'],
+['#1c5bb8','330,650 480,650 575,555 575,200'],
+['#1f9d55','700,350 700,520 780,600 1000,600 1080,520 1080,250'],
+['#f08a00','250,170 250,400 330,480 330,650']];
+L.forEach(l=>el('polyline',{points:l[1],fill:'none',stroke:l[0],'stroke-width':14,'stroke-linejoin':'round','stroke-linecap':'butt'}));
+// stations: x,y,name,dx,dy,anchor,interchange
+const S=[
+[120,250,'湖畔北通り',0,-22,'middle'],[350,250,'市立図書館',-8,-22,'middle'],[450,350,'東門',-18,30,'middle'],[700,350,'中央駅',20,34,'start',1],[800,250,'旧市街',0,-22,'middle'],[940,250,'時計台',0,-22,'middle'],[1080,250,'鳳港',0,-22,'middle',1],
+[250,250,'北橋',-20,-22,'end',1],[250,170,'大学北門',18,5,'start'],[250,330,'理工パーク',-20,5,'end'],[330,480,'附属学校',-20,5,'end'],[330,570,'市場前',-20,5,'end'],[330,650,'南駅',-14,-14,'end',1],
+[480,650,'浄水場',0,30,'middle'],[575,555,'川べり公園',18,5,'start'],[575,450,'市民会館',18,5,'start'],[575,350,'市中心',18,26,'start',1],[575,270,'県立病院',18,5,'start'],[575,200,'北郊',18,5,'start'],
+[700,450,'電力大学',18,5,'start'],[780,600,'東港',0,30,'middle'],[890,600,'魚市場',0,30,'middle'],[1000,600,'税関',0,30,'middle'],[1080,520,'リゾート',-20,5,'end'],[1080,400,'海峡大橋',-20,5,'end'],
+[575,350,'',0,0,'middle']];
+const drawn={};
+S.forEach(([x,y,n,dx,dy,a,ic])=>{
+ if(!(x+','+y in drawn)||ic){ if(ic) el('circle',{cx:x,cy:y,r:12,fill:'#fff',stroke:'#111','stroke-width':5}); else el('circle',{cx:x,cy:y,r:6.5,fill:'#fff',stroke:'#111','stroke-width':3.5});drawn[x+','+y]=1}
+ if(n){const t=el('text',{x:x+dx,y:y+dy,'text-anchor':a,'font-size':ic?18:16,'font-weight':ic?700:500,fill:'#111'});t.textContent=n}
+});
+</script></body></html>

@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Video render temp (render-video.js の生成物)
+.video-tmp-*/
+**/.video-tmp-*/
+.seek-tmp-*
+**/.seek-tmp-*
+
+# Personal asset index（個人の実データ。.example.json のテンプレートだけを残す）
+assets/personal-asset-index.json
+
+# 環境変数（API key などの機密情報）
+.env
+.env.local
+
+# Voiceover 作業ディレクトリ（TTS mp3、timeline.json の一時生成物。再生成できる）
+**/_narration/
+**/_narration_*/
+
+# Node / editor / OS
+node_modules/
+*.swp
+.idea/
+.vscode/
+Thumbs.db
+
+# 開発/テストの中間生成物（スキル内部の開発用。ユーザーには配布しない）
+**/design-demos/
+_style-research/
+
+# Demo の大きな動画（リポジトリを膨らませないため含めない）
+__pycache__/
+
+
+# 自分で用意した音源（ライセンス上リポジトリに含めない。assets/audio/README.md 参照）
+assets/audio/**/*.mp3
+assets/audio/**/*.wav
+assets/audio/*.mp3
+assets/audio/*.wav

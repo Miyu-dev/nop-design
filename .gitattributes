@@ -1,0 +1,4 @@
+# 改行コードを LF にそろえる（Windows でもシェルスクリプトが動くように）
+* text=auto eol=lf
+# 公式配布物と 1 バイトも変えない（integrity の照合用）
+assets/vendor/*.js -text

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>14 斜めに切った流体のグラデーションの帯</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+html,body{margin:0;width:1200px;height:750px;overflow:hidden}
+body{background:#fff;color:#0A2540;font-family:"Hanken Grotesk","Noto Sans JP",sans-serif;position:relative}
+.band{position:absolute;left:-100px;right:-100px;top:-260px;height:740px;transform:skewY(-9deg);transform-origin:top left;background:linear-gradient(100deg,#635BFF 0%,#8A5CFF 22%,#00B8F0 48%,#7AE6C0 62%,#FF7AB8 82%,#FFB35C 100%);background-size:130% 100%}
+.band:after{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 78% 80%,rgba(255,255,255,.25),transparent)}
+.nav{position:absolute;top:0;left:0;right:0;height:72px;display:flex;align-items:center;padding:0 64px;color:#fff;font-size:15px;font-weight:500;gap:32px;z-index:2}
+.nav b{font-size:23px;font-weight:700;margin-right:16px;letter-spacing:-.5px}
+.nav .r{margin-left:auto;background:#fff;color:#635BFF;padding:9px 20px;border-radius:999px;font-weight:600}
+.hero{position:absolute;left:64px;top:132px;width:620px;color:#fff;z-index:2}
+.hero h1{margin:0;font-size:60px;line-height:1.1;letter-spacing:-2px;font-weight:700}
+.hero p{margin:20px 0 26px;font-size:19px;line-height:1.6;opacity:.95;max-width:520px}
+.btn{display:inline-block;background:#0A2540;color:#fff;font-weight:600;padding:13px 24px;border-radius:999px;margin-right:12px;font-size:16px}
+.btn.o{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.7)}
+.card{position:absolute;left:740px;top:128px;width:384px;background:#fff;border-radius:14px;box-shadow:0 30px 60px -12px rgba(50,50,93,.35),0 18px 36px -18px rgba(0,0,0,.3);padding:24px;z-index:3;transform:rotate(-1.5deg)}
+.card .t{font-size:13px;color:#697386;letter-spacing:.5px}
+.card h3{margin:4px 0 14px;font-size:21px;letter-spacing:-.3px}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #E3E8EE;font-size:16px}
+.row span:last-child{font-weight:600}
+.pay{margin-top:14px;background:#635BFF;color:#fff;text-align:center;padding:12px;border-radius:8px;font-weight:600;font-size:16px}
+.feat{position:absolute;left:64px;right:64px;top:548px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.feat .n{font-size:13px;font-weight:700;color:#635BFF;letter-spacing:1px}
+.feat h4{margin:6px 0 6px;font-size:21px;letter-spacing:-.3px}
+.feat p{margin:0;font-size:16px;line-height:1.6;color:#425466}
+.feat div{border-top:2px solid #0A2540;padding-top:14px}
+</style></head><body>
+<div class="band"></div>
+<div class="nav"><b>幕開け</b><span>チケット</span><span>会場</span><span>精算</span><span>開発者</span><span class="r">お問い合わせ</span></div>
+<div class="hero"><h1>小劇場のどの公演も<br>無事に幕が上がるように</h1><p>地方の小劇場と独立系の劇団のためのチケットのプラットフォーム：販売、入場チェック、分配を 1 つのシステムで。</p><span class="btn">無料で始める →</span><span class="btn o">デモを見る</span></div>
+<div class="card"><div class="t">今週の公演 · 赤れんが劇場</div><h3>『雨の路地の人』第 3 回</h3>
+<div class="row"><span>一般 × 42</span><span>¥ 3,360</span></div><div class="row"><span>学生 × 18</span><span>¥ 900</span></div><div class="row"><span>手数料</span><span>- ¥ 128</span></div><div class="row"><span>劇団への分配</span><span>¥ 4,132</span></div>
+<div class="pay">木曜 09:00 に精算・入金済み</div></div>
+<div class="feat">
+<div><span class="n">01 / 販売</span><h4>3 分で公演を公開</h4><p>座席表、早割、団体券。フォームに入力するだけで、技術の知識は要らない。</p></div>
+<div><span class="n">02 / 入場チェック</span><h4>スマホで読み取り、オフラインでも確認</h4><p>地下の劇場は電波が弱いので、名簿をあらかじめチェック用のスマホに同期。</p></div>
+<div><span class="n">03 / 分配</span><h4>公演の翌日に自動で分配</h4><p>会場、劇団、脚本家に取り決めの比率で。明細は 1 件ずつ確認できる。</p></div>
+</div>
+</body></html>

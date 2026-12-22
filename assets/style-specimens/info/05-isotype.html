@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>05 ISOTYPE の図形統計</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1200px;height:750px;overflow:hidden}
+:root{--paper:#F0E8D6;--k:#1A1A1A;--red:#C8321F;--blue:#2A5A89;--ochre:#D6A022}
+body{background:var(--paper);color:var(--k);font-family:Jost,"Noto Sans JP",sans-serif;position:relative}
+.bar{position:absolute;left:0;top:0;width:1200px;height:14px;background:var(--k)}
+.bar:after{content:"";position:absolute;left:60px;top:0;width:120px;height:14px;background:var(--red)}
+h1{position:absolute;left:60px;top:44px;margin:0;font:700 44px/1.1 Jost,"Noto Sans JP";letter-spacing:.01em}
+h1 small{display:block;font:500 17px/1 Jost;letter-spacing:.28em;color:var(--red);margin-bottom:10px}
+.sub{position:absolute;left:60px;top:150px;font:500 18px/1.5 "Noto Sans JP";width:620px}
+.key{position:absolute;right:60px;top:46px;width:240px;border:3px solid var(--k);padding:12px 14px;display:flex;gap:14px;align-items:center;background:var(--paper)}
+.key svg{flex:none}
+.key div{font:700 17px/1.35 "Noto Sans JP"}
+.key div span{font:500 16px "Noto Sans JP";display:block}
+#rows{position:absolute;left:60px;top:226px;width:1080px}
+.row{height:92px;border-top:2px solid var(--k);position:relative;display:flex;align-items:center}
+.row:last-child{border-bottom:2px solid var(--k)}
+.name{width:176px;font:900 30px/1 "Noto Sans JP";letter-spacing:.02em;flex:none}
+.name small{display:block;font:500 14px Jost;letter-spacing:.2em;margin-top:6px;opacity:.75}
+.icons{display:flex;gap:6px;flex:none;align-items:center}
+.n{white-space:nowrap;margin-left:18px;font:700 32px Jost}
+.n small{font:500 15px "Noto Sans JP"}
+.foot{position:absolute;left:60px;bottom:16px;font:500 15px "Noto Sans JP";width:1080px;display:flex;justify-content:space-between}
+</style></head><body>
+<div class="bar"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="rec" viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="currentColor"/><circle cx="50" cy="50" r="40" fill="none" stroke="#F0E8D6" stroke-width="1.6" opacity=".55"/><circle cx="50" cy="50" r="32" fill="none" stroke="#F0E8D6" stroke-width="1.6" opacity=".55"/><circle cx="50" cy="50" r="24" fill="none" stroke="#F0E8D6" stroke-width="1.6" opacity=".55"/><circle cx="50" cy="50" r="15" fill="#F0E8D6"/><circle cx="50" cy="50" r="3.6" fill="currentColor"/></symbol></defs></svg>
+<h1><small>VINYL SALES 2025</small>レコード店が 1 年に売ったアナログ盤</h1>
+<div class="sub">北町の「こだま」レコード店は、年間 7,400 枚を販売。レコードの絵 1 つが 200 枚を表す。絵の大きさは変えず、多く売れたら絵を増やす。</div>
+<div class="key"><svg width="54" height="54" style="color:var(--k)"><use href="#rec" width="54" height="54"/></svg><div>＝ 200 枚<span>半分 ＝ 100 枚</span></div></div>
+<div id="rows"></div>
+<div class="foot"><span>架空のデータ、スタイル見本専用</span><span>データ：「こだま」レコード店の POS 記録、2025 年 1–12 月</span></div>
+<script>
+const rows=[['ロック','ROCK',12,'#C8321F'],['ジャズ','JAZZ',9.5,'#2A5A89'],['エレクトロ','ELECTRONIC',7.5,'#1A1A1A'],['フォーク','FOLK',5,'#D6A022'],['クラシック','CLASSICAL',3,'#2A5A89']];
+const host=document.getElementById('rows'),S=58;
+rows.forEach(([n,en,v,c])=>{const r=document.createElement('div');r.className='row';
+ let ic='';for(let i=0;i<Math.floor(v);i++)ic+=`<svg width="${S}" height="${S}" style="color:${c}"><use href="#rec" width="${S}" height="${S}"/></svg>`;
+ const f=v-Math.floor(v);if(f>0)ic+=`<svg width="${S*f}" height="${S}" viewBox="0 0 ${100*f} 100" style="color:${c}"><use href="#rec" width="100" height="100"/></svg>`;
+ r.innerHTML=`<div class="name">${n}<small>${en}</small></div><div class="icons">${ic}</div><div class="n">${(v*200).toLocaleString()}<small> 枚</small></div>`;host.appendChild(r)});
+</script></body></html>

@@ -1,0 +1,51 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>12 図解の矢印の企業版</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+html,body{margin:0;width:1200px;height:750px;overflow:hidden}
+body{background:#F4F7FB;color:#0B2545;font-family:'IBM Plex Sans','Noto Sans JP',sans-serif;position:relative}
+h1{position:absolute;left:56px;top:34px;margin:0;font-size:34px;font-weight:700;letter-spacing:-.01em}
+.sub{position:absolute;left:56px;top:84px;font-size:17px;color:#4A5F7A}
+.sec{position:absolute;left:56px;font-size:13px;font-weight:700;letter-spacing:.12em;color:#1B6FD1}
+.flow{position:absolute;left:56px;top:158px;width:1070px;height:92px;display:flex}
+.step{flex:1;height:92px;background:#1B6FD1;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 0 0 40px;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%,28px 50%);margin-right:-12px;box-sizing:border-box}
+.step:first-child{clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%);padding-left:26px}
+.step b{font-size:22px}.step span{font-size:15px;opacity:.9;margin-top:3px}
+.step:nth-child(2){background:#2E83E0}.step:nth-child(3){background:#4A98EC}.step:nth-child(4){background:#0B2545}
+.layers{position:absolute;left:56px;top:318px;width:660px}
+.lay{display:flex;margin-bottom:8px;height:78px}
+.lay .tag{width:130px;background:#0B2545;color:#fff;font-size:15px;font-weight:600;display:flex;align-items:center;padding-left:16px;box-sizing:border-box}
+.lay .cells{flex:1;display:flex;gap:6px;border:2px solid #0B2545;padding:5px;box-sizing:border-box;background:#fff}
+.cell{flex:1;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600;color:#fff}
+.c1{background:#1B6FD1}.c2{background:#E8833A}.c3{background:#2BA58A}.c4{background:#7B5CC4}
+.lay.base .cells{background:#DDE6F2}.lay.base .cell{background:#8FA6C4;color:#0B2545}
+.grid{position:absolute;left:770px;top:318px;width:374px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ic{background:#fff;border:2px solid #0B2545;height:128px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:600}
+.ic svg{width:38px;height:38px;fill:none;stroke:#1B6FD1;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.legend{position:absolute;left:56px;bottom:30px;font-size:13px;color:#4A5F7A;display:flex;gap:22px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+</style></head><body>
+<h1>1 つのプラットフォームで、着想から公開までの執筆の流れ全体をカバー</h1>
+<div class="sub">筆跡 AI 執筆プラットフォームの機能一覧 · コンテンツチーム向け</div>
+<div class="sec" style="top:134px">制作の旅 JOURNEY</div>
+<div class="flow">
+<div class="step"><b>1 企画</b><span>話題と読者の疑問</span></div>
+<div class="step"><b>2 起稿</b><span>構成から初稿へ</span></div>
+<div class="step"><b>3 推敲</b><span>文体と事実確認</span></div>
+<div class="step"><b>4 公開</b><span>複数チャネルへの配信と振り返り</span></div></div>
+<div class="sec" style="top:290px">プラットフォームの構成 PLATFORM</div>
+<div class="layers">
+<div class="lay"><div class="tag">アプリの層</div><div class="cells"><div class="cell c1">企画レーダー</div><div class="cell c2">共同執筆</div><div class="cell c3">事実確認</div><div class="cell c4">公開センター</div></div></div>
+<div class="lay"><div class="tag">知能の層</div><div class="cells"><div class="cell c1">意味検索</div><div class="cell c2">文体モデル</div><div class="cell c3">引用の出典追跡</div><div class="cell c4">読者像</div></div></div>
+<div class="lay base"><div class="tag" style="background:#4A5F7A">データの層</div><div class="cells"><div class="cell">原稿庫 · 素材庫 · ブランド用語集 · 閲覧データ</div></div></div>
+<div style="margin-top:28px;font-size:18px;line-height:1.7;color:#27405F;width:600px">4 つの製品ラインが同じデータ基盤を共有する：企画で集めた素材は自動で起稿の引用庫に入り、公開後は文体モデルの学習サンプルとして戻ってくる。</div>
+</div>
+<div class="grid">
+<div class="ic"><svg viewBox="0 0 40 40"><circle cx="18" cy="18" r="10"/><path d="M26 26l9 9"/></svg>企画の検索</div>
+<div class="ic"><svg viewBox="0 0 40 40"><rect x="6" y="5" width="28" height="30" rx="2"/><path d="M12 14h16M12 21h16M12 28h9"/></svg>構成の下書き</div>
+<div class="ic"><svg viewBox="0 0 40 40"><path d="M8 32l4-1L32 11l-3-3L9 28z"/><path d="M26 14l3 3"/></svg>文体の推敲</div>
+<div class="ic"><svg viewBox="0 0 40 40"><path d="M7 21l9 9L33 11"/></svg>事実確認</div>
+<div class="ic"><svg viewBox="0 0 40 40"><circle cx="12" cy="20" r="5"/><circle cx="29" cy="10" r="5"/><circle cx="29" cy="30" r="5"/><path d="M16 18l9-6M16 22l9 6"/></svg>複数チャネル配信</div>
+<div class="ic"><svg viewBox="0 0 40 40"><path d="M6 33V20M16 33V10M26 33V16M36 33V6"/></svg>データの振り返り</div>
+</div>
+<div class="legend"><span><i style="background:#1B6FD1"></i>企画ライン</span><span><i style="background:#E8833A"></i>執筆ライン</span><span><i style="background:#2BA58A"></i>品質ライン</span><span><i style="background:#7B5CC4"></i>配信ライン</span></div>
+</body></html>

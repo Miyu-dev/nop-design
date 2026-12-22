@@ -1,0 +1,29 @@
+/* SNS 画像セット（Instagram カルーセル、X、note など）用の共通 CSS。既定は Instagram 4:5 の 1080×1350。
+   使い方：<main class="sns-deck"> の中に <section class="sns-page"> を並べる。連続する絵巻は <section class="sns-strip" style="--n:3">。
+   書き出しと診断は scripts/sns_render.py。別サイズにするときは :root の --W / --H と sns_render.py の --size をそろえる（X 1600×900、note 1280×670）。 */
+:root{
+  --W:1080px; --H:1350px; --m:72px;
+  /* 文字サイズの下限：1080 幅のキャンバスで本文 36 / ラベル 28（スマホ表示で約 13pt / 10pt）。幅を変えたら比例させる */
+  --body:36px; --label:28px;
+  /* 色は例。実際は design-styles.md の色の導出プロトコルに従い内容から取る */
+  --paper:#F7F6F2; --dot:#D8D6CE; --ink:#211F1C; --ink2:#5C5852; --gray:#726D66; --line:#E6E3DB;
+  --accent:#FFD447; --accent2:#FFF1BF; --accentText:#4D3E00; --shade:60,40,0;
+  /* 和文フォント（references/typography.md 第 4 章）。Web フォントを読み込まない場合も OS の和文書体にフォールバックする */
+  --display:"Figtree","Noto Sans JP",sans-serif;
+  --sans:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+  --latin:"Figtree","Inter","Helvetica Neue",Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--paper)}   /* ページと同じ色：design_lint は body から背景色を取る */
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;line-break:strict}
+.sns-deck{display:flex;flex-direction:column;width:max-content}
+.sns-page{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:var(--paper);flex:none}
+.sns-strip{position:relative;width:calc(var(--W) * var(--n,3));height:var(--H);overflow:hidden;background:var(--paper);flex:none}
+.abs{position:absolute}
+.dots{background-image:radial-gradient(circle,var(--dot) 2.4px,transparent 2.9px);background-size:40px 40px;background-position:20px 20px}
+/* 切り抜き画像（透過 PNG / WebP の主役素材）に落とす影 */
+.cutout{position:absolute;display:block;filter:drop-shadow(0 16px 18px rgba(var(--shade),.17)) drop-shadow(0 2px 3px rgba(var(--shade),.12))}
+.body{font-size:var(--body);line-height:1.7}
+.label{font-size:var(--label);line-height:1.4}
+.pageno{position:absolute;right:var(--m);bottom:48px;font:800 var(--label) var(--latin);letter-spacing:2px}
